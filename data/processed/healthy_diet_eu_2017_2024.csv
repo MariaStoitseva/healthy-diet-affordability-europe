@@ -1,4 +1,4 @@
-country,year,healthy_diet_cost_ppp,unable_to_afford_pct,unable_to_afford_people,median_income_pps,food_expenditure_pct,housing_expenditure_pct,health_expenditure_pct,transport_expenditure_pct,restaurants_expenditure_pct
+country,year,healthy_diet_cost_ppp,unable_to_afford_pct,unable_to_afford_millions,median_income_pps,food_expenditure_pct,housing_expenditure_pct,health_expenditure_pct,transport_expenditure_pct,restaurants_expenditure_pct
 AUT,2017,2.06,2.5,0.2,23361,10.1,21.5,4.1,12.5,12.6
 AUT,2018,2.11,2.4,0.2,23204,10.1,21.5,4.1,12.7,12.6
 AUT,2019,2.19,2.8,0.2,23687,10.0,21.8,4.0,12.5,12.8
