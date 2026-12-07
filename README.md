@@ -43,9 +43,15 @@ The project combines three publicly available datasets from two official statist
 
 ### 1. FAO — Cost and Affordability of a Healthy Diet
 
-**Source:** Food and Agriculture Organization of the United Nations (FAO)
+**Data provider:** Food and Agriculture Organization of the United Nations (FAO)
+
+**Data platform:** World Bank Data360
+
+**Dataset:** Cost and Affordability of a Healthy Diet (CoAHD)
 
 **File:** `FAO_CAHD.csv`
+
+**Source URL:** https://data360.worldbank.org/en/dataset/FAO_CAHD
 
 This dataset provides estimates of healthy diet costs and affordability.
 
@@ -356,14 +362,16 @@ The findings of this project should be interpreted with the following limitation
 - **Incomplete expenditure data:** Lithuania has missing expenditure values for 2017, which were retained as missing.
 - **Estimated indicators:** FAO healthy diet cost and unaffordability values are statistical estimates rather than direct observations of individual household spending.
 - **Time coverage:** The analysis covers 2017–2024 and does not provide forecasts for future years.
+- **Income-related methodology:** FAO unaffordability estimates incorporate information about income or expenditure distributions. Therefore, the relationship between median income and unaffordability should not be interpreted as an entirely independent association or evidence of causation.
 
 ## References and Data Sources
 
 1. **Food and Agriculture Organization of the United Nations (FAO)**  
    Cost and Affordability of a Healthy Diet (CoAHD).  
-   https://www.fao.org/faostat/
+   Accessed through World Bank Data360.  
+   https://data360.worldbank.org/en/dataset/FAO_CAHD
 
-2. **Eurostat — Distribution of Income by Quantiles**  
+2. **Eurostat — Mean and Median Income by Age and Sex**  
    Dataset: `ilc_di03` — Median equivalised net income.  
    https://ec.europa.eu/eurostat/databrowser/view/ilc_di03/default/table?lang=en
 
